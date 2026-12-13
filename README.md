@@ -328,4 +328,4 @@ Python 3.12, FastAPI, Uvicorn, SQLAlchemy 2.0 (async) with asyncpg, PostgreSQL 1
 
 ---
 
-Harsh Patil, 2027
+Harsh Patil, 2026
